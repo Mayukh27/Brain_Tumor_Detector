@@ -62,11 +62,11 @@ Brain-Tumor-Detection/
 
 - `app.py`: The main Flask application file.
 - `Brain-Tumor-Images/`: Directory containing training and testing images.
-- `models/bt_resnet50_model.keras`: Pre-trained ResNet50 model for brain tumor detection.
+- `trainmodel.py`: Script for training the model.
+- `models/`: Save the ResNet50 model for brain tumor detection.
 - `requirements.txt`: List of required Python packages.
 - `static/photos/`: Directory for storing uploaded photos.
 - `templates/`: HTML templates for the web application.
-- `trainmodel.py`: Script for training the model (if applicable).
 
 ## Templates
 
