@@ -33,21 +33,20 @@ Brain-Tumor-Detection/
 ## Installation
 
 1. Clone the repository:
-    ```sh
+   
     git clone https://github.com/yourusername/Brain-Tumor-Detection.git
     cd Brain-Tumor-Detection
-    ```
-
-2. Create a virtual environment and activate it:
-    ```sh
+   
+3. Create a virtual environment and activate it:
+    
     python -m venv venv
     source venv/bin/activate  # On Windows use `venv\Scripts\activate`
-    ```
+  
 
-3. Install the required packages:
-    ```sh
+4. Install the required packages:
+   
     pip install -r requirements.txt
-    ```
+   
 
 ## Usage
 
@@ -55,7 +54,7 @@ Brain-Tumor-Detection/
 
     python app.py
 
-2. Open your web browser and go to `http://127.0.0.1:5000`.
+2. Open your web browser and go to  http://127.0.0.1:5000 .
 
 3. Upload an MRI image to get the prediction.
 
@@ -74,6 +73,8 @@ Brain-Tumor-Detection/
 - `index.html`: The main page where users can upload MRI images.
 - `result.html`: The result page displaying the prediction.
 - `error.html`: The error page displayed when something goes wrong.
+
+## Download Dataset : https://www.kaggle.com/datasets/masoudnickparvar/brain-tumor-mri-dataset
 
 ## Requirements
 
