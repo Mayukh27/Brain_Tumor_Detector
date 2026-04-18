@@ -3,7 +3,7 @@
 This project is a web application for detecting brain tumors from MRI images using a pre-trained ResNet50 model.
 
 ## Project Structure
-
+```
 Brain-Tumor-Detection/
 ├── app.py                     # Main application file to run the web app
 ├── Brain-Tumor-Images/        # Directory containing images for training and testing
@@ -29,7 +29,7 @@ Brain-Tumor-Detection/
 ├── trainmodel.py              # Script for training the model
 └── README.md                  # Documentation file for the project
 
-
+```
 ## Installation
 
 1. Clone the repository:
